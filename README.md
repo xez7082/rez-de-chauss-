@@ -1,5 +1,7 @@
 # RDC Floor Card v4.8.0
 
+[![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![HA Badge](https://img.shields.io/badge/Home%20Assistant-Custom%20Card-blue.svg)](https://www.home-assistant.io/)
 
