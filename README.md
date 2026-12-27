@@ -9,7 +9,7 @@
 *Anciennement « RDC Floor Card ».*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![HA Badge](https://img.shields.io/badge/Home%20Assistant-Custom%20Card-blue.svg)](https://www.home-assistant.io/)
+[![HA Badge](https://img.shields.io/badge/Home_Assistant-41BDF5?logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
 
 Une carte Lovelace personnalisée, moderne et intuitive pour Home Assistant, conçue pour centraliser le contrôle de votre rez-de-chaussée avec un style **Glassmorphism**.
 
